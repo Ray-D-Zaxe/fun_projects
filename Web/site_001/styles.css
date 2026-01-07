@@ -1,0 +1,31 @@
+input {
+    margin: 0% 5%;
+}
+
+label {
+    margin: 0% 5%;
+}
+
+
+.set-container {
+    background-color: aqua;
+    border: 1px solid black;
+    border-radius: 3px;
+    padding: 0.9px;
+    box-sizing: border-box;
+}
+
+.cb-container {
+    background-color: beige;
+    border-radius: 3px;
+    padding: 1%;
+    text-align: center;
+}
+
+.lb-container {
+    background-color: bisque;
+    border-radius: 3px;
+    padding: 1%;
+    text-align: center;
+    /* display: grid; */
+}
